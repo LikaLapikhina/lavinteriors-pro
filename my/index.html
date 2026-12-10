@@ -1124,7 +1124,7 @@
         }
         if (stateData && typeof stateData === 'object') {
           var changed = false;
-          var isFirstBootOnLaptop = !localStorage.getItem('lav_work_projects_db_v44_dec09') || localStorage.getItem('lav_work_projects_db_v43_dec09') || localStorage.getItem('lav_work_projects_db_v42_dec07') || localStorage.getItem('lav_work_projects_db_v41_dec02') || localStorage.getItem('lav_work_projects_db_v40_nov29') || localStorage.getItem('lav_work_projects_db_v39_nov25') || localStorage.getItem('lav_work_projects_db_v38_nov22') || localStorage.getItem('lav_work_projects_db_v37_nov22') || localStorage.getItem('lav_work_projects_db_v8') || localStorage.getItem('lav_work_projects_db_v7');
+          var isFirstBootOnLaptop = !localStorage.getItem('lav_work_projects_db_v45_dec10') || localStorage.getItem('lav_work_projects_db_v44_dec09') || localStorage.getItem('lav_work_projects_db_v43_dec09') || localStorage.getItem('lav_work_projects_db_v42_dec07') || localStorage.getItem('lav_work_projects_db_v41_dec02') || localStorage.getItem('lav_work_projects_db_v40_nov29') || localStorage.getItem('lav_work_projects_db_v39_nov25') || localStorage.getItem('lav_work_projects_db_v38_nov22') || localStorage.getItem('lav_work_projects_db_v37_nov22') || localStorage.getItem('lav_work_projects_db_v8') || localStorage.getItem('lav_work_projects_db_v7');
           Object.keys(stateData).forEach(function(k) {
             if (k.startsWith('lav_') && stateData[k]) {
               if (isFirstBootOnLaptop || forceReloadUI || !localStorage.getItem(k)) {
@@ -1161,10 +1161,10 @@
         }
       };
 
-      // Очистка старого кэша браузера, чтобы всегда показывались свежие данные 09.12.2026 (0611 УТВЕРЖДЁН +8 647 ₽ на 16.12, 0606 отправлен 08.12, 14/27 закрыто — ЭКВАТОР ПРОЕКТОВ!)
-      if (localStorage.getItem('lav_schema_ver') !== 'v44_dec09_0611') {
-        ['lav_custom_edits_v23','lav_custom_edits_v36_nov19','lav_custom_edits_v37_nov22','lav_modeling_html_v12','lav_calls_html_v12','lav_projects_tbody_v18','lav_sheet_nov11_v16','lav_sheet_nov11_v36_nov19','lav_sheet_nov25_v39','lav_sheet_dec02_v40','lav_sheet_dec02_v41','lav_sheet_dec09_v42','lav_sheet_dec09_v43','lav_calendar_events_2026_v17','lav_calendar_events_2026_v36_nov19','lav_calendar_events_2026_v38_nov22','lav_calendar_events_2026_v39_nov25','lav_calendar_events_2026_v40_nov29','lav_calendar_events_2026_v41_dec02','lav_calendar_events_2026_v42_dec07','lav_calendar_events_2026_v43_dec09','lav_work_projects_db_v21','lav_work_projects_db_v37_nov22','lav_work_projects_db_v38_nov22','lav_work_projects_db_v39_nov25','lav_work_projects_db_v40_nov29','lav_work_projects_db_v41_dec02','lav_work_projects_db_v42_dec07','lav_work_projects_db_v43_dec09'].forEach(function(k){ localStorage.removeItem(k); });
-        localStorage.setItem('lav_schema_ver', 'v44_dec09_0611');
+      // Очистка старого кэша браузера, чтобы всегда показывались свежие данные 10.12.2026 (факт 09.12 = 31 177 ₽ с 0611, отправлены 0600 и 0574, ГОРЯЩИХ = 0!)
+      if (localStorage.getItem('lav_schema_ver') !== 'v45_dec10_31177') {
+        ['lav_custom_edits_v23','lav_custom_edits_v36_nov19','lav_custom_edits_v37_nov22','lav_modeling_html_v12','lav_calls_html_v12','lav_projects_tbody_v18','lav_sheet_nov11_v16','lav_sheet_nov11_v36_nov19','lav_sheet_nov25_v39','lav_sheet_dec02_v40','lav_sheet_dec02_v41','lav_sheet_dec09_v42','lav_sheet_dec09_v43','lav_sheet_dec16_v44','lav_calendar_events_2026_v17','lav_calendar_events_2026_v36_nov19','lav_calendar_events_2026_v38_nov22','lav_calendar_events_2026_v39_nov25','lav_calendar_events_2026_v40_nov29','lav_calendar_events_2026_v41_dec02','lav_calendar_events_2026_v42_dec07','lav_calendar_events_2026_v43_dec09','lav_calendar_events_2026_v44_dec09','lav_work_projects_db_v21','lav_work_projects_db_v37_nov22','lav_work_projects_db_v38_nov22','lav_work_projects_db_v39_nov25','lav_work_projects_db_v40_nov29','lav_work_projects_db_v41_dec02','lav_work_projects_db_v42_dec07','lav_work_projects_db_v43_dec09','lav_work_projects_db_v44_dec09'].forEach(function(k){ localStorage.removeItem(k); });
+        localStorage.setItem('lav_schema_ver', 'v45_dec10_31177');
       }
       window.__pullLavCloudState = pullCloudState;
     })();
@@ -1214,7 +1214,7 @@
   <div class="top-bar">
     <div class="brand">
       <h1 data-editable="true">⚡ LAV COMMAND CENTER — Личный кабинет Анжелики</h1>
-      <p data-editable="true">Среда <b>09.12.2026</b> • 🏆 <b>ПРОЙДЕН ЭКВАТОР ПРОЕКТОВ — ЗАКРЫТО 14 ИЗ 27 (52%)!</b> • Сегодня выплата <b>20 530,00 ₽ ✅</b> (выведено уже <b>206 805,90 ₽ — 58,3%</b>) • 🎉 <b>0611 УТВЕРДИЛИ (+8 647 ₽ на 16.12 — напомнить Елене!)</b> • ✅ <b>0606 ОТПРАВЛЕНА ВЧЕРА!</b> • Осталось <b>всего 13 проектов</b> (из них 4 ждут клиента → реально в работе только <b>9 пр.</b>!)</p>
+      <p data-editable="true">Четверг <b>10.12.2026</b> • 🏆 <b>ВЫВЕДЕНО 61,0% (217 452,90 ₽) • ГОРЯЩИХ ПРОСРОЧЕК = 0!</b> • Вчера пришло <b>31 177,00 ₽ ✅</b> (<b>0593</b> 8 780 + <b>0545</b> 6 750 + <b>0637</b> 5 000 + <b>0611</b> 10 647 — ⚠️ проверить +2 000 ₽ аванса!) • Вчера отправлены <b>0600</b> и <b>0574</b>! Из <b>13</b> открытых <b>6 ждут клиента</b> → на тебе осталось <b>всего 7 проектов!</b></p>
     </div>
     <div class="top-actions">
       <a href="javascript:(async function(){try{var c=new AbortController();var t=setTimeout(function(){c.abort();},1200);var r=await fetch('http://127.0.0.1:3033/homestyler-panel.js?t='+Date.now(),{signal:c.signal});clearTimeout(t);if(r.ok){window.__SKYPRO_SERVER_ORIGIN__='http://127.0.0.1:3033';(0,eval)(await r.text());return;}}catch(e){}try{var ep=await (await fetch('https://lavinteriors.pro/office/skypro-endpoint.json?t='+Date.now())).json();if(ep&&ep.tunnelUrl){window.__SKYPRO_SERVER_ORIGIN__=ep.tunnelUrl.replace(/\/+$/,'');var r2=await fetch(window.__SKYPRO_SERVER_ORIGIN__+'/homestyler-panel.js?t='+Date.now());(0,eval)(await r2.text());return;}}catch(e2){}alert('Не удалось подключиться к 3DSky серверу ПК');})();void(0);" class="action-btn" style="background:linear-gradient(135deg,#2563eb,#1d4ed8);border-color:#60a5fa;color:#fff;text-decoration:none;font-weight:700;" title="Зажми левой кнопкой мыши и перетащи на панель закладок браузера! Внутри Homestyler 1 клик по закладке откроет панель 3DSky Pro">⚡ 3DSky Панель</a>
@@ -1231,29 +1231,29 @@
   <!-- ==================== ГЛАВНЫЕ 5 ЦИФР (НОЯБРЬ: ЭТА СРЕДА 04.11 + СЛЕД. СРЕДА 11.11 + АРХИВ ОКТЯБРЯ) ==================== -->
   <div class="kpi-strip">
     <div class="kpi-card highlight-green">
-      <div class="kpi-label">✅ ВЫПЛАТА СЕГОДНЯ (СР 09.12.2026)</div>
-      <div class="kpi-val" id="kpi-in-sheet" style="color:#34d399;" data-editable="true">20 530,00 ₽ ✅</div>
-      <div class="kpi-sub" id="kpi-in-sub" data-editable="true"><b>0593</b> (+8 780 ₽ 🏆), <b>0545</b> (+6 750 ₽ 🏆), <b>0637</b> (+5 000 ₽ ПР+визы ✅) • Декабрь уже: <b>45 293,70 ₽</b> (6 сред подряд &gt;20к!)</div>
+      <div class="kpi-label">✅ ПОЛУЧЕНО ВЧЕРА (СР 09.12.2026)</div>
+      <div class="kpi-val" id="kpi-in-sheet" style="color:#34d399;" data-editable="true">31 177,00 ₽ ✅</div>
+      <div class="kpi-sub" id="kpi-in-sub" data-editable="true"><b>0593</b> (8 780 🏆) + <b>0545</b> (6 750 🏆) + <b>0637</b> (5 000) + <b>0611</b> (<b>10 647 🏆</b> — ⚠️ без вычета аванса 2к от 04.11!) • Декабрь: <b>55 940,70 ₽</b></div>
     </div>
     <div class="kpi-card highlight-yellow">
-      <div class="kpi-label">🎯 СЛЕД. СРЕДА 16.12 (0611 УЖЕ В КАРМАНЕ!)</div>
-      <div class="kpi-val" id="kpi-not-in-sheet" style="color:#fbbf24;" data-editable="true">8 647 – 40 000+ ₽</div>
-      <div class="kpi-sub" id="kpi-not-sub" data-editable="true">🚨 <b>ГАРАНТ: 0611 (+8 647 ₽, ВД Елена — напомнить!)</b> • Шансы на 16.12: <b>0601</b> (+6 922,50), <b>0654</b> (+7к), <b>0640</b> (+1 742), <b>0600</b> (+4,1к), <b>0574</b> (+9,14к), <b>0606</b> (+10,9к), <b>0615</b> (~12,5–18к)</div>
+      <div class="kpi-label">🎯 ПРОГНОЗ НА СЛЕД. СРЕДУ (16.12.2026)</div>
+      <div class="kpi-val" id="kpi-not-in-sheet" style="color:#fbbf24;" data-editable="true">15 000 – 45 000 ₽</div>
+      <div class="kpi-sub" id="kpi-not-sub" data-editable="true">Быстрые закрытия (<b>15 664,50 ₽</b>): <b>0601</b> (+6 922,50), <b>0654</b> (+7к), <b>0640</b> (+1 742) + уже отправлены: <b>0606</b> (+10,9к), <b>0574</b> (+9,14к), <b>0600</b> (+4,1к), <b>0615</b> (~12,5–18к)</div>
     </div>
     <div class="kpi-card highlight-purple" style="border-color:#a855f7; background:rgba(168,85,247,0.14);">
-      <div class="kpi-label" style="color:#e9d5ff;">🎨 ОСТАТОК ЗА ВИЗЫ (10 ОТКР. + 0611)</div>
-      <div class="kpi-val" style="color:#c084fc;" data-editable="true">86 998,50 ₽</div>
-      <div class="kpi-sub" data-editable="true"><b>8 647 ₽</b> (0611 уже утв., ждёт 16.12!) + <b>78 351,50 ₽</b> в 10 открытых визах • С <b>0615</b> по 18к → <b>~92 498 ₽</b></div>
+      <div class="kpi-label" style="color:#e9d5ff;">🎨 ОСТАТОК ЗА ВИЗЫ (10 ПРОЕКТОВ)</div>
+      <div class="kpi-val" style="color:#c084fc;" data-editable="true">78 351,50 ₽</div>
+      <div class="kpi-sub" data-editable="true">Осталось <b>10 проектов «Только Визы»</b> (из них 5 уже у клиентов!) • С <b>0615</b> по 18к вместо 12,5к → <b>~83 851,50 ₽</b></div>
     </div>
     <div class="kpi-card highlight-blue">
-      <div class="kpi-label">💼 ВЕСЬ ОСТАТОК (13 В РАБОТЕ + 0611)</div>
-      <div class="kpi-val" style="color:#60a5fa;" data-editable="true">148 073,10 ₽</div>
-      <div class="kpi-sub" data-editable="true">8 647 ₽ (0611 на 16.12) + 78 351,50 ₽ (10 виз) + <b>61 074,60 ₽</b> (3 полных: <b>0663</b> 26,2к, <b>0631</b> 19,3к, <b>0637</b> 15,57к)</div>
+      <div class="kpi-label">💼 ВЕСЬ ОСТАТОК В КОМПАНИИ (13 ПР.)</div>
+      <div class="kpi-val" style="color:#60a5fa;" data-editable="true">139 426,10 ₽</div>
+      <div class="kpi-sub" data-editable="true">78 351,50 ₽ (10 виз) + <b>61 074,60 ₽</b> (3 полных: <b>0663</b> 26,2к, <b>0631</b> 19,3к, <b>0637</b> 15,57к) • ⚠️ Если вычтут переплату 2к по 0611 → <b>137 426 ₽</b></div>
     </div>
     <div class="kpi-card" style="border-color:rgba(16,185,129,0.35); background:rgba(15,23,42,0.85);">
-      <div class="kpi-label" style="color:#6ee7b7;">🏆 58,3% ВЫВЕДЕНО • 14 ИЗ 27 ЗАКРЫТО (52%!)</div>
-      <div class="kpi-val" style="color:#a7f3d0;" data-editable="true">206 805,90 ₽ ✅</div>
-      <div class="kpi-sub" data-editable="true">Окт: 66,3к • Нояб: 95,2к • Дек (02+09): 45,3к • В работе всего <b>13 пр.</b> (4 ждут клиента → реально <b>9 пр.</b>!), <b>14</b> в архиве (+<b>0611 🏆</b>)!</div>
+      <div class="kpi-label" style="color:#6ee7b7;">🏆 ВЫВЕДЕНО 61,0% • 14 ИЗ 27 ЗАКРЫТО!</div>
+      <div class="kpi-val" style="color:#a7f3d0;" data-editable="true">217 452,90 ₽ ✅</div>
+      <div class="kpi-sub" data-editable="true">Окт: 66,3к • Нояб: 95,2к • Дек (2 среды): <b>55 940,70 ₽</b> • В работе <b>13 пр.</b> (6 ждут клиента → на тебе <b>7 пр.</b>!), <b>14</b> полностью оплачены!</div>
     </div>
   </div>
 
@@ -1360,41 +1360,73 @@
   <div id="tab-sheet" class="tab-section">
     <div class="today-grid">
       <div>
-        <div class="block-box red-priority" style="border-width:2px;">
+        <div class="block-box green-priority" style="border-width:2px;">
           <div class="block-header">
             <div>
-              <div class="block-title" style="color:#fca5a5; font-size:16px;">🚨 1. КОНТРОЛЬ СЛЕДУЮЩЕЙ ВЫПЛАТЫ (СРЕДА 16.12.2026) — УЖЕ ЗАФИКСИРОВАН 0611!</div>
-              <div class="block-subtitle">Чтобы ВД не забыли поставить — фиксируем каждый утверждённый проект сразу:</div>
+              <div class="block-title" style="color:#34d399; font-size:16px;">✅ 1. ФАКТ ПОСТУПЛЕНИЯ 09.12.2026 — 31 177,00 ₽ ✅ (ЗАКРЫТЫ 0593, 0545 И 0611!)</div>
+              <div class="block-subtitle">ИП Сошин А.С. • Сверка до копейки: 20 530 ₽ (по табличке) + ровно 10 647 ₽ (полная сумма 0611)!</div>
             </div>
           </div>
           <div id="list-in-sheet">
-            <div class="sheet-item in-sheet" data-id="0611_1612" data-amount="8647" data-in="true">
+            <div class="sheet-item in-sheet" data-id="0611_0912" data-amount="10647" data-in="true">
               <div>
-                <span class="tag tag-proj">0611</span> <span class="tag tag-tg">📱 TG • ВД ЕЛЕНА</span> <span class="tag tag-green">🏆 УТВЕРЖДЁН 09.12 — ЗАКРЫТ 100%!</span>
+                <span class="tag tag-proj">0611</span> <span class="tag tag-tg">📱 TG • ВД Елена</span> <span class="tag tag-money">⚠️ ЗАКРЫТ 100%, НО ПРИШЛО 10 647 ₽ (+2 000 ₽ СВЕРХУ!)</span>
                 <div style="font-weight:700; font-size:13.2px; margin-top:3px;" data-editable="true">
-                  <b>НАПОМНИТЬ ВД ЕЛЕНЕ</b> поставить финальный остаток <b>+ 8 647,00 ₽</b> в выплату на среду <b>16.12.2026</b>! (Ранее получено: 2 000 аванс 04.11 + 500 доп. созвон 02.12).
+                  <b>31 177 − 20 530 = ровно 10 647,00 ₽</b> (полный договор 0611: 78 м² × 136,50 ₽)! Похоже, <b>забыли вычесть аванс 2 000 ₽ от 04.11</b> (либо +2к — отдельная доплата, напр. с/у 0640). Иметь в виду на случай перерасчёта −2 000 ₽ в следующую среду!
                 </div>
               </div>
               <div style="text-align:right; min-width:130px;">
-                <div style="font-size:16px; font-weight:900; color:#34d399; margin-bottom:4px;">+ 8 647,00 ₽ ✅</div>
-                <button class="sheet-toggle-btn btn-in" onclick="toggleSheetItem(this)">🚨 В табл. 16.12</button>
+                <div style="font-size:16px; font-weight:900; color:#34d399; margin-bottom:4px;">+ 10 647,00 ₽ ✅</div>
+                <button class="sheet-toggle-btn btn-in" onclick="toggleSheetItem(this)">⚠️ Переплата +2к?</button>
+              </div>
+            </div>
+
+            <div class="sheet-item in-sheet" data-id="0593_0912" data-amount="8780" data-in="true">
+              <div>
+                <span class="tag tag-proj">0593</span> <span class="tag tag-max">💬 MAX • ВД Настя</span> <span class="tag tag-green">🏆 ИТОГ — ЗАКРЫТ И ОПЛАЧЕН 100%!</span>
+                <div style="font-weight:700; font-size:13.2px; margin-top:3px;" data-editable="true">
+                  <b>+ 8 780,00 ₽ ✅</b> (всего 10 780 ₽, остаток 0 ₽).
+                </div>
+              </div>
+              <div style="text-align:right; min-width:130px;">
+                <div style="font-size:16px; font-weight:900; color:#34d399; margin-bottom:4px;">+ 8 780,00 ₽ ✅</div>
+                <button class="sheet-toggle-btn btn-in" onclick="toggleSheetItem(this)">✅ Оплачено 09.12</button>
+              </div>
+            </div>
+
+            <div class="sheet-item in-sheet" data-id="0545_0912" data-amount="6750" data-in="true">
+              <div>
+                <span class="tag tag-proj">0545</span> <span class="tag tag-tg">📱 TG • ВД Алёна</span> <span class="tag tag-green">🏆 ФИНАЛ ВИЗ — ЗАКРЫТ И ОПЛАЧЕН 100%!</span>
+                <div style="font-weight:700; font-size:13.2px; margin-top:3px;" data-editable="true">
+                  <b>+ 6 750,00 ₽ ✅</b> (всего 10 250 ₽, остаток 0 ₽).
+                </div>
+              </div>
+              <div style="text-align:right; min-width:130px;">
+                <div style="font-size:16px; font-weight:900; color:#34d399; margin-bottom:4px;">+ 6 750,00 ₽ ✅</div>
+                <button class="sheet-toggle-btn btn-in" onclick="toggleSheetItem(this)">✅ Оплачено 09.12</button>
+              </div>
+            </div>
+
+            <div class="sheet-item in-sheet" data-id="0637_0912" data-amount="5000" data-in="true">
+              <div>
+                <span class="tag tag-proj">0637</span> <span class="tag tag-max">💬 MAX • ВД Елена</span> <span class="tag tag-green">✅ ПР + АВАНС ВИЗЫ ОПЛАЧЕНЫ!</span>
+                <div style="font-weight:700; font-size:13.2px; margin-top:3px;" data-editable="true">
+                  <b>+ 5 000,00 ₽ ✅</b> (всего 9 000 ₽ из 24 570 ₽, остаток <b>15 570,00 ₽</b>).
+                </div>
+              </div>
+              <div style="text-align:right; min-width:130px;">
+                <div style="font-size:16px; font-weight:900; color:#34d399; margin-bottom:4px;">+ 5 000,00 ₽ ✅</div>
+                <button class="sheet-toggle-btn btn-in" onclick="toggleSheetItem(this)">✅ Оплачено 09.12</button>
               </div>
             </div>
           </div>
-
-          <div style="margin-top:10px; font-size:12.5px; font-weight:900; color:#fde68a; margin-bottom:6px;">🎯 КАНДИДАТЫ НА 16.12 (ЗАКРЫТЬ ДО ВЕЧЕРА ВТ 15.12):</div>
-          <div id="list-not-in-sheet">
-            <div style="font-size:12.5px; color:#e2e8f0; line-height:1.58; padding:4px 2px;">
-              • 🟢 <b>Быстрые закрытия (+15 664,50 ₽):</b> <b>0601</b> (+6 922,50 ₽, ИИ-правки), <b>0654</b> (+7 000 ₽, мелкие правки), <b>0640</b> (+1 742 ₽, сцена готова!)<br>
-              • 🟡 <b>Отправленные / горящие этой недели (+36 642+ ₽):</b> <b>0606</b> (+10 900 ₽ — УЖЕ ОТПРАВЛЕНА 08.12!), <b>0600</b> (+4 100 ₽), <b>0574</b> (+9 142 ₽), <b>0615</b> (~12,5–18к)
-            </div>
-          </div>
+          <div id="list-not-in-sheet"></div>
         </div>
 
         <div class="block-box" style="border-color:rgba(16,185,129,0.45); background:rgba(16,185,129,0.06);">
           <div class="block-header">
             <div>
-              <div class="block-title" style="color:#34d399;">🏆 2. ИСТОРИЯ ВСЕХ ВЫПЛАТ — 206 805,90 ₽ (58,3% ВЫВЕДЕНО!)</div>
+              <div class="block-title" style="color:#34d399;">🏆 2. ИСТОРИЯ ВСЕХ ВЫПЛАТ — 217 452,90 ₽ (61,0% УЖЕ НА РУКАХ!)</div>
             </div>
           </div>
           <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:8px; font-size:12px;">
@@ -1414,9 +1446,9 @@
               <div style="color:#cbd5e1; font-size:11px;">0596 (12 147), 0620 (6,5к), 0619 (5 616,70), 0611 (500)</div>
             </div>
             <div style="padding:9px; border-radius:10px; background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.5);">
-              <div style="color:#6ee7b7; font-weight:800;">2-я среда дек • 09.12.2026 (СЕГОДНЯ)</div>
-              <div style="font-size:15.5px; font-weight:900; color:#34d399; margin:3px 0;">20 530,00 ₽ ✅</div>
-              <div style="color:#e2e8f0; font-size:11px;">0593 (8 780 🏆), 0545 (6 750 🏆), 0637 (5 000 ✅)</div>
+              <div style="color:#6ee7b7; font-weight:800;">2-я среда дек • 09.12.2026</div>
+              <div style="font-size:15.5px; font-weight:900; color:#34d399; margin:3px 0;">31 177,00 ₽ ✅</div>
+              <div style="color:#e2e8f0; font-size:11px;">0611 (10 647 🏆), 0593 (8 780 🏆), 0545 (6 750 🏆), 0637 (5 000)</div>
             </div>
           </div>
         </div>
@@ -1426,38 +1458,42 @@
         <div class="block-box purple-priority">
           <div class="block-header">
             <div>
-              <div class="block-title" style="color:#c084fc;">📊 3. ЧТО ОСТАЛОСЬ В РАБОТЕ — ВСЕГО 13 ПРОЕКТОВ (139 426,10 ₽)</div>
-              <div class="block-subtitle">14 из 27 уже закрыты (52%)! Из 13 открытых 4 ждут клиента → реально нужно сделать только 9:</div>
+              <div class="block-title" style="color:#c084fc;">📊 3. ЧТО ОСТАЛОСЬ — ВСЕГО 13 ПРОЕКТОВ (139 426,10 ₽) • ГОРЯЩИХ = 0!</div>
+              <div class="block-subtitle">6 из 13 уже у клиентов (вкл. 0600 и 0574 вчера!) → на тебе всего 7 реальных проектов:</div>
             </div>
           </div>
 
           <div style="display:flex; flex-direction:column; gap:8px; font-size:12.4px;">
-            <div style="padding:10px 12px; border-radius:10px; background:rgba(239,68,68,0.10); border:1px solid rgba(239,68,68,0.4);">
-              <div style="font-weight:900; color:#fecaca; margin-bottom:4px;">🔥 ГОРЯТ / ПОЧТИ ГОТОВЫ (СР 09.12 – ЧТ 10.12) — 5 ПР. (28 906,50 ₽):</div>
+            <div style="padding:10px 12px; border-radius:10px; background:rgba(245,158,11,0.10); border:1px solid rgba(245,158,11,0.4);">
+              <div style="font-weight:900; color:#fde68a; margin-bottom:4px;">⚡ 1. БЫСТРЫЕ ДЕНЬГИ НА 16.12 (0 сборки с нуля!) — 3 ПР. (15 664,50 ₽):</div>
               <div style="color:#cbd5e1; line-height:1.52;">
-                1. <b>0574</b> (TG): <b>9 142 ₽</b> <i>(ОБЕЩАЛА СЕГОДНЯ В СРЕДУ 09.12!)</i><br>
-                2. <b>0600</b> (MAX): <b>4 100 ₽</b> <i>(обещала ПН–ВТ — маленькая 33 м²!)</i><br>
-                3. <b>0601</b> (TG): <b>6 922,50 ₽</b> <i>(лёгкие ИИ-правки → быстрые деньги на 16.12!)</i><br>
-                4. <b>0640</b> (MAX): <b>1 742 ₽</b> <i>(сцена готова — 30 мин рендер и закрыть!)</i><br>
-                5. <b>0654</b> (TG): <b>7 000 ₽</b> <i>(всё понр., мелкие правки + всего 2 плана до НГ!)</i>
+                • <b>0601</b> (TG): <b>6 922,50 ₽</b> <i>(лёгкие ИИ-правки, им всё понр.!)</i><br>
+                • <b>0640</b> (MAX): <b>1 742,00 ₽</b> <i>(сцена готова — 30 мин рендер и закрыть!)</i><br>
+                • <b>0654</b> (TG): <b>7 000,00 ₽</b> <i>(всё понр., мелкие правки + всего 2 плана до НГ!)</i>
               </div>
             </div>
 
             <div style="padding:10px 12px; border-radius:10px; background:rgba(168,85,247,0.10); border:1px solid rgba(168,85,247,0.4);">
-              <div style="font-weight:900; color:#e9d5ff; margin-bottom:4px;">📐 ЗАЩИТА ЧЕРТЕЖЕЙ ДО НГ + 2 ВИЗЫ (11–14.12) — 4 ПР. (66 549,60 ₽):</div>
+              <div style="font-weight:900; color:#e9d5ff; margin-bottom:4px;">📐 2. ЗАЩИТА ЧЕРТЕЖЕЙ ДО НГ (11–14.12) — 2 ПОЛНЫХ (45 504,60 ₽):</div>
               <div style="color:#cbd5e1; line-height:1.52;">
-                • <b>Полные (под РД 21–28.12):</b> <b>0631</b> (TG, <b>19 304,60 ₽</b>) и <b>0663</b> (TG, <b>26 200 ₽</b>)<br>
-                • <b>Визы без чертежей:</b> <b>0589</b> (MAX, <b>11 445 ₽</b>) и <b>0613</b> (MAX, <b>9 600 ₽</b> правки)
+                • <b>0631</b> (TG): <b>19 304,60 ₽</b> <i>(агенту в ночь → сдать визы 11–12.12 → РД 21–26.12)</i><br>
+                • <b>0663</b> (TG): <b>26 200,00 ₽</b> <i>(агенту в ночь → сдать визы 12–14.12 → РД 22–28.12)</i>
+              </div>
+            </div>
+
+            <div style="padding:10px 12px; border-radius:10px; background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.35);">
+              <div style="font-weight:900; color:#6ee7b7; margin-bottom:4px;">🟠 3. СПОКОЙНЫЕ ВИЗЫ (без чертежей) — 2 ПР. (21 045,00 ₽):</div>
+              <div style="color:#cbd5e1; line-height:1.52;">
+                • <b>0589</b> (MAX, 120 м²): <b>11 445,00 ₽</b> • <b>0613</b> (MAX, правки): <b>9 600,00 ₽</b>
               </div>
             </div>
 
             <div style="padding:10px 12px; border-radius:10px; background:rgba(59,130,246,0.10); border:1px solid rgba(59,130,246,0.4);">
-              <div style="font-weight:900; color:#93c5fd; margin-bottom:4px;">⏸️ МЯЧ У КЛИЕНТОВ (НЕ ГОРЯТ!) — 4 ПР. (43 970,00 ₽):</div>
+              <div style="font-weight:900; color:#93c5fd; margin-bottom:4px;">⏸️ 4. ОТПРАВЛЕНЫ / МЯЧ У КЛИЕНТОВ (НЕ ГОРЯТ!) — 6 ПР. (57 212,00 ₽):</div>
               <div style="color:#cbd5e1; line-height:1.52;">
-                • <b>0606</b> (MAX, <b>10 900 ₽</b> — <b>ОТПРАВЛЕНА ВЧЕРА 08.12 ✅!</b>)<br>
-                • <b>0615</b> (TG, <b>~12 500–18 000 ₽</b> — отправлена 01.12)<br>
-                • <b>0609</b> (TG, <b>5 000 ₽</b> — ждём ответ)<br>
-                • <b>0637</b> (MAX, <b>15 570 ₽</b> — ждём бриф на визы от клиентки)
+                • <b>0574</b> (TG, <b>9 142 ₽</b> — <b>ушёл 09.12 ✅!</b>) • <b>0600</b> (MAX, <b>4 100 ₽</b> — <b>ушёл 09.12 ✅!</b>)<br>
+                • <b>0606</b> (MAX, <b>10 900 ₽</b> — ушёл 08.12 ✅) • <b>0615</b> (TG, <b>~12,5–18к</b> — ушёл 01.12)<br>
+                • <b>0609</b> (TG, <b>5 000 ₽</b>) • <b>0637</b> (MAX, <b>15 570 ₽</b> — ждём бриф на визы)
               </div>
             </div>
           </div>
@@ -1494,7 +1530,7 @@
 
         <div class="block-box" style="margin-bottom:0; background:rgba(0,0,0,0.28);">
           <div class="block-header" style="margin-bottom:8px; padding-bottom:6px;">
-            <div class="block-title" id="selected-date-title" style="color:#fbbf24; font-size:14px;">📌 9 Декабря 2026 (Среда — Сегодня 💰)</div>
+            <div class="block-title" id="selected-date-title" style="color:#fbbf24; font-size:14px;">📌 10 Декабря 2026 (Четверг — Сегодня)</div>
             <button class="copy-btn" onclick="addCalEventPrompt()">➕ Записать на этот день</button>
           </div>
           <div id="selected-date-events" class="task-list" style="margin-bottom:10px;"></div>
@@ -1503,49 +1539,49 @@
       </div>
     </div>
 
-        <!-- ==================== ГЛАВНЫЙ ФОКУС: СР 09.12 (14/27 ЗАКРЫТО! ЧТО РЕАЛЬНО ГОРИТ) ==================== -->
+        <!-- ==================== ГЛАВНЫЙ ФОКУС: ЧТ 10.12 (ГОРЯЩИХ = 0! 61% ВЫВЕДЕНО!) ==================== -->
     <div class="block-box red-priority" style="margin-bottom:18px; border-width:2px; background:linear-gradient(135deg, rgba(16,185,129,0.16), rgba(15,23,42,0.95)); box-shadow:0 8px 28px rgba(16,185,129,0.22);">
       <div class="block-header" style="margin-bottom:10px; padding-bottom:8px;">
         <div>
-          <div class="block-title" style="color:#6ee7b7; font-size:17px;">🏆 ЭКВАТОР ПРОЕКТОВ ПРОЙДЕН (14 ИЗ 27 ЗАКРЫТО!) • 0611 УТВЕРЖДЁН (+8 647 ₽ НА 16.12!) • 0606 ОТПРАВЛЕНА!</div>
-          <div class="block-subtitle" style="color:#fde68a; margin-top:3px;">Сегодня +20 530 ₽ (выведено 206 805,90 ₽ — 58,3%)! Из 13 оставшихся проектов 4 ждут клиента — реально нужно сделать всего 9!</div>
+          <div class="block-title" style="color:#6ee7b7; font-size:17px;">🏆 ВЧЕРА ПРИШЛО 31 177 ₽ (ВЫВЕДЕНО 217 452,90 ₽ = 61%!) • ГОРЯЩИХ ПРОСРОЧЕК СЕГОДНЯ = 0!!</div>
+          <div class="block-subtitle" style="color:#fde68a; margin-top:3px;">0574 и 0600 ушли вчера, 0606 позавчера — 6 из 13 открытых проектов уже у клиентов! На тебе осталось ВСЕГО 7 проектов (3 лёгких + 2 полных под НГ + 2 спокойные визы).</div>
         </div>
       </div>
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:10px;">
-        <div style="background:rgba(0,0,0,0.38); border:1.5px solid #ef4444; border-radius:12px; padding:11px 13px;">
+        <div style="background:rgba(0,0,0,0.38); border:1.5px solid #10b981; border-radius:12px; padding:11px 13px;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-            <span class="tag tag-red">🔥 ГОРИТ ПРЯМО СЕЙЧАС (СР 09.12)</span>
-            <span class="tag tag-proj">0574 • 0600</span>
+            <span class="tag tag-green">💰 СВЕРКА 09.12: +31 177,00 ₽ ✅</span>
+            <span class="tag tag-proj">0611 • 0593 • 0545 • 0637</span>
           </div>
-          <div style="font-weight:900; font-size:13.5px; color:#fff;">🚨 0574 (обещала в СР!) + 0600 (33 м², ПН–ВТ)</div>
-          <div style="font-size:12px; color:#cbd5e1; margin-top:3px;"><b>0574</b> (+9 142 ₽) — единственный жёсткий срок прямо на сегодня! <b>0600</b> (+4 100 ₽) — маленькая 33 м², быстро закрыть просрочку с ПН–ВТ!</div>
+          <div style="font-weight:900; font-size:13.5px; color:#fff;">⚠️ Важная деталь: 0611 оплатили ПОЛНОСТЬЮ (10 647 ₽)!</div>
+          <div style="font-size:12px; color:#cbd5e1; margin-top:3px;">20 530 + 10 647 = ровно <b>31 177 ₽</b>! Видимо, не вычли аванс <b>2 000 ₽ от 04.11</b> (или доплатили 2к за с/у 0640) — держи в уме на случай перерасчёта −2к в след. среду!</div>
         </div>
 
-        <div style="background:rgba(0,0,0,0.38); border:1.5px solid #f59e0b; border-radius:12px; padding:11px 13px;">
+        <div style="background:rgba(0,0,0,0.38); border:1.5px solid #ef4444; border-radius:12px; padding:11px 13px;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-            <span class="tag tag-money">⚡ ЛЁГКИЕ ДЕНЬГИ НА 16.12 (03D С НУЛЯ!)</span>
+            <span class="tag tag-red">⚡ 3 ЛЁГКИХ НА 16.12 (0 сборки с нуля!)</span>
             <span class="tag tag-proj">0601 • 0640 • 0654</span>
           </div>
-          <div style="font-weight:900; font-size:13.5px; color:#fff;">💰 +15 664,50 ₽ к уже закрытому 0611 (+8 647 ₽)!</div>
-          <div style="font-size:12px; color:#cbd5e1; margin-top:3px;"><b>0601</b> (+6 922,50 ₽) — чуть ИИ-правок. <b>0640</b> (+1 742 ₽) — сцена готова, 30 мин рендер! <b>0654</b> (+7к) — мелкие правки + всего 2 плана до НГ!</div>
+          <div style="font-weight:900; font-size:13.5px; color:#fff;">💰 +15 664,50 ₽ за пару часов работы!</div>
+          <div style="font-size:12px; color:#cbd5e1; margin-top:3px;"><b>0601</b> (+6 922,50 ₽ ИИ-правки), <b>0640</b> (+1 742 ₽ — сцена готова!), <b>0654</b> (+7к — мелкие правки + 2 плана до НГ!). Все 3 реально закрыть до 16.12!</div>
         </div>
 
         <div style="background:rgba(0,0,0,0.38); border:1.5px solid #a855f7; border-radius:12px; padding:11px 13px;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
             <span class="tag tag-purple">📐 ЗАЩИТА ЧЕРТЕЖЕЙ ДО НГ (11–14.12)</span>
-            <span class="tag tag-proj">0631 • 0663 (+ 0589, 0613)</span>
+            <span class="tag tag-proj">0631 • 0663</span>
           </div>
-          <div style="font-weight:900; font-size:13.5px; color:#fff;">🛡️ Ночью агенты собирают 0631 и 0663!</div>
-          <div style="font-size:12px; color:#cbd5e1; margin-top:3px;">Сдать визы <b>0631</b> и <b>0663</b> до 12–14.12 → спокойно сделать 2 альбома РД 21–28.12! <b>0589</b> и <b>0613</b> — спокойно без чертежей.</div>
+          <div style="font-weight:900; font-size:13.5px; color:#fff;">🛡️ Ночным агентам: 0631 (ЧТ→ПТ) и 0663 (ПТ→СБ)!</div>
+          <div style="font-size:12px; color:#cbd5e1; margin-top:3px;">Сдать визы <b>0631</b> и <b>0663</b> до 12–14.12 → спокойно закрыть оба альбома РД 21–28.12! <b>0589</b> и <b>0613</b> без чертежей, не горят.</div>
         </div>
 
         <div style="background:rgba(0,0,0,0.38); border:1.5px solid #3b82f6; border-radius:12px; padding:11px 13px;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-            <span class="tag tag-blue">⏸️ МЯЧ У КЛИЕНТОВ (4 ПР. — ЗАБЫТЬ!)</span>
-            <span class="tag tag-proj">0606 ✅ • 0615 • 0609 • 0637</span>
+            <span class="tag tag-blue">💎 ЧИСТЫЕ ДНИ В НОВЫЕ ДОРОГИЕ ПРОЕКТЫ!</span>
+            <span class="tag tag-proj">6 ПР. У КЛИЕНТОВ ✅</span>
           </div>
-          <div style="font-weight:900; font-size:13.5px; color:#fff;">🎉 0606 УШЛА ВЧЕРА — ПОЖАР СНЯТ!</div>
-          <div style="font-size:12px; color:#cbd5e1; margin-top:3px;"><b>0606</b> (+10,9к) отправлена 08.12! <b>0615</b> и <b>0609</b> ждут ОС. По <b>0637</b> ждём бриф. <b>ЧТ–ПТ можно спокойно посвятить новым проектам!</b></div>
+          <div style="font-weight:900; font-size:13.5px; color:#fff;">🎉 0574, 0600, 0606, 0615, 0609, 0637 — мяч у них!</div>
+          <div style="font-size:12px; color:#cbd5e1; margin-top:3px;">Ни одной просрочки! Спокойно отдаёшь ЧТ–ПТ своим новым дорогим проектам, а в свободное окно закрываешь 3 быстрые правки!</div>
         </div>
       </div>
     </div>
@@ -1555,31 +1591,20 @@
         <div class="block-box red-priority">
           <div class="block-header">
             <div>
-              <div class="block-title" style="color:#f87171;">📅 ЧТО ДЕЛАЕМ СР 09.12 – ПН 14.12 (ВСЕГО 9 РЕАЛЬНЫХ ПРОЕКТОВ!)</div>
-              <div class="block-subtitle">4 из 13 проектов ждут ответа клиента — закрываем 5 горящих/лёгких, а 0631/0663/0589 собираем через ночных агентов!</div>
+              <div class="block-title" style="color:#f87171;">📅 СПОКОЙНЫЙ ПЛАН (ЧТ 10.12 – ВТ 15.12) • ВСЕГО 7 ПРОЕКТОВ НА ТЕБЕ!</div>
+              <div class="block-subtitle">Горящих сроков нет — спокойно держишь фокус на новых дорогих проектах, а эти 7 добиваешь с помощью ночных агентов:</div>
             </div>
             <button class="copy-btn" onclick="addNewTaskPrompt('modeling')">➕ Добавить</button>
           </div>
           <div class="task-list" id="modeling-task-list">
-            <div class="task-item hot-task" onclick="toggleTask(this)">
-              <div class="check-circle">✓</div>
-              <div class="task-body">
-                <div class="task-top">
-                  <span class="tag tag-red">🔴 СЕГОДНЯ СР 09.12 • 2 СРОКА + БЫСТРЫЕ ПРАВКИ</span>
-                  <span class="tag tag-proj">0574 • 0600 • 0601 • 0640 • 0654</span>
-                </div>
-                <div class="task-title" data-editable="true">• <b>1. 0574 (+9 142 ₽):</b> обещала сегодня в среду 09.12!<br>• <b>2. 0600 (+4 100 ₽, 33 м²):</b> обещала ПН–ВТ (маленькая, быстро закрыть!).<br>• <b>3. Лёгкие (если ещё не ушли):</b> <b>0601</b> (+6 922,50 ₽ ИИ-правки), <b>0640</b> (+1 742 ₽ — сцена готова!), <b>0654</b> (+7 000 ₽ — мелкие правки + 2 плана до НГ!).</div>
-              </div>
-            </div>
-
             <div class="task-item done" onclick="toggleTask(this)">
               <div class="check-circle">✓</div>
               <div class="task-body">
                 <div class="task-top">
-                  <span class="tag tag-green">💎 ЧТ 10.12 – ПТ 11.12 • ЧИСТЫЕ ДНИ В НОВЫЕ ДОРОГИЕ ПРОЕКТЫ!</span>
-                  <span class="tag tag-proj">НОВЫЕ ПРОЕКТЫ + НОЧНЫЕ АГЕНТЫ</span>
+                  <span class="tag tag-green">💎 ЧТ 10.12 – ПТ 11.12 • НОВЫЕ ДОРОГИЕ ПРОЕКТЫ + 3 БЫСТРЫХ (15 664,50 ₽)</span>
+                  <span class="tag tag-proj">0601 • 0640 • 0654</span>
                 </div>
-                <div class="task-title" data-editable="true">• Днём 100% фокус на твои новые дорогие проекты (по старой компании НИКТО не горит!).<br>• <b>🌙 Ночью агенты собирают:</b> <b>0631</b> (полный!), <b>0663</b> (полный!) и <b>0589</b> (120 м²).</div>
+                <div class="task-title" data-editable="true">• <b>💎 Главный фокус:</b> твои новые важные проекты.<br>• <b>⚡ В лёгком окне (на выплату 16.12):</b> скинуть ИИ-правки <b>0601 (+6 922,50 ₽)</b>, отрендерить готовый <b>0640 (+1 742 ₽)</b> и мелкие правки <b>0654 (+7 000 ₽)</b>.<br>• <b>🌙 Ночью агентам:</b> сборка полных <b>0631</b> (ЧТ→ПТ) и <b>0663</b> (ПТ→СБ), плюс <b>0589</b>.</div>
               </div>
             </div>
 
@@ -1587,10 +1612,20 @@
               <div class="check-circle">✓</div>
               <div class="task-body">
                 <div class="task-top">
-                  <span class="tag tag-purple">📐 СБ–ПН 12–14.12 • СДАЧА ВИЗ 0631, 0663 + 0589, 0613</span>
+                  <span class="tag tag-purple">📐 СБ–ПН 12–14.12 • ОТПРАВКА ВИЗ ПОЛНЫХ (0631, 0663) + 0589, 0613</span>
                   <span class="tag tag-proj">0631 • 0663 • 0589 • 0613</span>
                 </div>
-                <div class="task-title" data-editable="true">• Отправить ночные визы полных <b>0631</b> и <b>0663</b> (чтобы спокойно сделать чертежи 21–28.12!), плюс <b>0589</b> и правки <b>0613</b>.<br>• 🚨 <b>ВТ 15.12 напомнить ВД Елене</b> про <b>0611 (+8 647 ₽)</b> + всех новых утвердившихся на выплату 16.12!</div>
+                <div class="task-title" data-editable="true">• Отрендерить и сдать ночные <b>0631 (19,3к)</b> и <b>0663 (26,2к)</b> — под спокойные чертежи 21–28.12!<br>• Сдать последние 2 спокойные визы: <b>0589 (11,4к)</b> и правки <b>0613 (9,6к)</b>.</div>
+              </div>
+            </div>
+
+            <div class="task-item blue-task" onclick="toggleTask(this)">
+              <div class="check-circle">✓</div>
+              <div class="task-body">
+                <div class="task-top">
+                  <span class="tag tag-money">💰 ВТ 15.12 → СР 16.12 • СВЕРКА ВЫПЛАТЫ (15 000 – 45 000 ₽)</span>
+                </div>
+                <div class="task-title" data-editable="true">• Собрать утверждения по отправленным <b>0601, 0640, 0654, 0606, 0574, 0600, 0615</b> и напомнить ВД до вечера ВТ 15.12!</div>
               </div>
             </div>
           </div>
@@ -1600,7 +1635,7 @@
       <div>
         <div class="block-box purple-priority">
           <div class="block-header">
-            <div class="block-title" style="color:#c084fc;">🚨 КОНТРОЛЬ 16.12 + МЯЧ У КЛИЕНТОВ (4 ПР.)</div>
+            <div class="block-title" style="color:#c084fc;">⏸️ 6 ПРОЕКТОВ У КЛИЕНТОВ + ПРОВЕРКА +2 000 ₽ ПО 0611</div>
             <button class="copy-btn" onclick="addNewTaskPrompt('calls')">➕ Добавить задачу</button>
           </div>
           <div class="task-list" id="calls-task-list">
@@ -1608,9 +1643,9 @@
               <div class="check-circle">✓</div>
               <div class="task-body">
                 <div class="task-top">
-                  <span class="tag tag-green">🚨 ЗАФИКСИРОВАНО НА СРЕДУ 16.12.2026:</span>
+                  <span class="tag tag-money">⚠️ МИНИ-ЗАМЕТКА ПО ВЧЕРАШНИМ 31 177 ₽:</span>
                 </div>
-                <div class="task-title" data-editable="true">• <b>0611 (TG, ВД Елена): +8 647,00 ₽ 🏆</b> — утвердили 09.12! Обязательно напомнить Елене до вечера ВТ 15.12, чтобы внесла в ведомость!</div>
+                <div class="task-title" data-editable="true">За <b>0611</b> пришло <b>10 647 ₽</b> вместо 8 647 ₽ (видимо, забыли вычесть аванс <b>2 000 ₽</b> от 04.11, либо докинули 2к за с/у 0640). Загляни в табличку компании — если переплата, просто держи в уме −2 000 ₽ на следующую среду.</div>
               </div>
             </div>
 
@@ -1618,10 +1653,9 @@
               <div class="check-circle">✓</div>
               <div class="task-body">
                 <div class="task-top">
-                  <span class="tag tag-blue">⏸️ МЯЧ У КЛИЕНТОВ (4 ПР. — ОТДЫХАЕМ ОТ НИХ!)</span>
-                  <span class="tag tag-proj">0606 ✅ • 0615 • 0609 • 0637</span>
+                  <span class="tag tag-blue">⏸️ 6 ПРОЕКТОВ У КЛИЕНТОВ (57 212 ₽ — НЕ ТРОГАЕМ!)</span>
                 </div>
-                <div class="task-title" data-editable="true">• <b>0606 (+10 900 ₽)</b> — ОТПРАВЛЕНА ВЧЕРА 08.12! Ждём ОС.<br>• <b>0615 (~12,5–18к)</b> — отправлена 01.12, ждём ОС.<br>• <b>0609 (+5 000 ₽)</b> — ждём ответ.<br>• <b>0637 (15 570 ₽)</b> — ждём бриф на визы.</div>
+                <div class="task-title" data-editable="true">• <b>0574 (+9 142 ₽)</b> — ушёл 09.12 ✅<br>• <b>0600 (+4 100 ₽)</b> — ушёл 09.12 ✅<br>• <b>0606 (+10 900 ₽)</b> — ушёл 08.12 ✅<br>• <b>0615 (~12,5–18к)</b> — ушёл 01.12 ✅<br>• <b>0609 (+5 000 ₽)</b> — ждём ответ<br>• <b>0637 (15 570 ₽)</b> — ждём бриф на визы</div>
               </div>
             </div>
           </div>
@@ -1646,12 +1680,12 @@
 
       <!-- БЫСТРЫЙ ФИЛЬТР ПО СРОЧНОСТИ И ДЕДЛАЙНАМ -->
       <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:12px; padding:10px 12px; border-radius:10px; background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.08);">
-        <span style="font-size:12px; font-weight:900; color:#e2e8f0;">⏱️ ИЕРАРХИЯ (09.12 • 13 АКТИВНЫХ / 14 АРХИВ — ЭКВАТОР!):</span>
+        <span style="font-size:12px; font-weight:900; color:#e2e8f0;">⏱️ СТАТУС (10.12 • ГОРЯЩИХ = 0! • 7 НА ТЕБЕ / 6 У КЛИЕНТОВ):</span>
         <button class="copy-btn dl-filter-btn" style="background:rgba(168,85,247,0.28); border-color:#c084fc; font-weight:800;" onclick="filterWorkProjectsByTier('all', this)">🔥 Все в работе (13)</button>
-        <button class="copy-btn dl-filter-btn" style="color:#fecaca; border-color:rgba(239,68,68,0.45);" onclick="filterWorkProjectsByTier('today_work', this)">🔴 ГОРИТ / БЫСТРЫЕ НА 16.12 (5)</button>
-        <button class="copy-btn dl-filter-btn" style="color:#fde68a; border-color:rgba(245,158,11,0.45);" onclick="filterWorkProjectsByTier('mon_tue', this)">🟠 ВИЗЫ БЕЗ СПЕШКИ (2)</button>
+        <button class="copy-btn dl-filter-btn" style="color:#fecaca; border-color:rgba(239,68,68,0.45);" onclick="filterWorkProjectsByTier('today_work', this)">⚡ БЫСТРЫЕ НА 16.12 (3)</button>
+        <button class="copy-btn dl-filter-btn" style="color:#fde68a; border-color:rgba(245,158,11,0.45);" onclick="filterWorkProjectsByTier('mon_tue', this)">🟠 СПОКОЙНЫЕ ВИЗЫ (2)</button>
         <button class="copy-btn dl-filter-btn" style="color:#e9d5ff; border-color:rgba(168,85,247,0.45);" onclick="filterWorkProjectsByTier('today_calls', this)">🟣 ПОЛНЫЕ (ЧЕРТЕЖИ ДО НГ • 2)</button>
-        <button class="copy-btn dl-filter-btn" style="color:#bfdbfe; border-color:rgba(59,130,246,0.45);" onclick="filterWorkProjectsByTier('waiting', this)">⏸️ МЯЧ У КЛИЕНТА (4)</button>
+        <button class="copy-btn dl-filter-btn" style="color:#bfdbfe; border-color:rgba(59,130,246,0.45);" onclick="filterWorkProjectsByTier('waiting', this)">⏸️ ОТПРАВЛЕНЫ / МЯЧ У КЛИЕНТА (6)</button>
         <button class="copy-btn dl-filter-btn" style="color:#f472b6; border-color:rgba(244,114,182,0.45);" onclick="filterWorkProjectsByTier('ch_max', this)">💬 Только MAX (6 пр.)</button>
         <button class="copy-btn dl-filter-btn" style="color:#38bdf8; border-color:rgba(56,189,248,0.45);" onclick="filterWorkProjectsByTier('ch_tg', this)">📱 Только Telegram (7 пр.)</button>
       </div>
@@ -2873,7 +2907,7 @@
     <div class="block-box">
       <div class="block-header">
         <div>
-          <div class="block-title">📊 ПОЛНАЯ БУХГАЛТЕРСКАЯ СВЕРКА ВСЕХ 27 ПРОЕКТОВ (09.12.2026: 14 ЗАКРЫТО • 13 В РАБОТЕ • 58,3% ВЫВЕДЕНО!)</div>
+          <div class="block-title">📊 ПОЛНАЯ БУХГАЛТЕРСКАЯ СВЕРКА ВСЕХ 27 ПРОЕКТОВ (10.12.2026: 14 ЗАКРЫТО • 13 В РАБОТЕ • 61,0% ВЫВЕДЕНО!)</div>
         </div>
         <button class="copy-btn" onclick="addNewProjectPrompt()">➕ Добавить проект</button>
       </div>
@@ -3022,15 +3056,15 @@
               <td style="color:#34d399; font-weight:900;" data-editable="true">+6 750 (09.12) ✅</td>
               <td style="color:#34d399; font-weight:700;" data-editable="true">0,00 ₽ (Закрыт 🏆)</td>
             </tr>
-            <tr class="fin-row-yellow">
+            <tr class="fin-row-green">
               <td>14</td>
               <td data-editable="true"><b>0611</b></td>
-              <td data-editable="true">📱 TG • ВД Елена • <span class="tag tag-green">🚨 УТВЕРЖДЁН 09.12! ПРОСИТЬ НА 16.12!</span></td>
-              <td data-editable="true">11 147,00 ₽</td>
+              <td data-editable="true">📱 TG • ВД Елена • <span class="tag tag-green">🏆 ОПЛАЧЕН 09.12! (⚠️ +2к без вычета аванса?)</span></td>
+              <td data-editable="true">13 147,00 ₽</td>
               <td data-editable="true">—</td>
               <td style="color:#34d399; font-weight:900;" data-editable="true">2 000,00 ₽ ✅</td>
-              <td style="color:#34d399; font-weight:900;" data-editable="true">500 (02.12)</td>
-              <td style="font-weight:900; color:#fbbf24;" data-editable="true">8 647,00 ₽ (🚨 НА 16.12!)</td>
+              <td style="color:#34d399; font-weight:900;" data-editable="true">500 + 10 647 ✅</td>
+              <td style="color:#34d399; font-weight:700;" data-editable="true">0,00 ₽ (Закрыт 🏆)</td>
             </tr>
             <tr class="fin-row-yellow">
               <td>15</td>
@@ -3055,7 +3089,7 @@
             <tr class="fin-row-yellow">
               <td>17</td>
               <td data-editable="true"><b>0600</b></td>
-              <td data-editable="true">💬 MAX • Оксана 33 м² • <span class="tag tag-red">🔴 №4 Обещала ПН–ВТ (33 м²)</span></td>
+              <td data-editable="true">💬 MAX • Оксана 33 м² • <span class="tag tag-blue">✅ ОТПРАВЛЕНА 09.12 → ждём ОС!</span></td>
               <td data-editable="true">6 600,00 ₽</td>
               <td data-editable="true">—</td>
               <td style="color:#34d399; font-weight:900;" data-editable="true">2 500,00 ₽ ✅</td>
@@ -3075,7 +3109,7 @@
             <tr class="fin-row-yellow">
               <td>19</td>
               <td data-editable="true"><b>0574</b></td>
-              <td data-editable="true">📱 TG • Андрей 2 эт. • <span class="tag tag-red">🔴 №6 Обещала в СР 09.12</span></td>
+              <td data-editable="true">📱 TG • Андрей 2 эт. • <span class="tag tag-blue">✅ ОТПРАВЛЕНА 09.12 → ждём ОС!</span></td>
               <td data-editable="true">12 142,00 ₽</td>
               <td style="color:#34d399; font-weight:900;" data-editable="true">3 000,00 ₽ ✅</td>
               <td data-editable="true">—</td>
@@ -3163,12 +3197,12 @@
               <td style="font-weight:800; color:#60a5fa;" data-editable="true">5 000,00 ₽</td>
             </tr>
             <tr style="background:rgba(255,255,255,0.08); font-weight:900; font-size:14px;">
-              <td colspan="3">ИТОГО ПО 27 ПРОЕКТАМ (ВЫВЕДЕНО 58,3%: 206 805,90 ₽ • ОСТАЛОСЬ ЗАБРАТЬ: 148 073,10 ₽):</td>
-              <td data-editable="true">354 879,00 ₽</td>
+              <td colspan="3">ИТОГО ПО 27 ПРОЕКТАМ (ВЫВЕДЕНО 61,0%: 217 452,90 ₽ • ОСТАЛОСЬ ЗАБРАТЬ: 139 426,10 ₽):</td>
+              <td data-editable="true">356 879,00 ₽</td>
               <td style="color:#34d399; font-size:14.5px;" data-editable="true">66 278,80 ₽ ✅</td>
               <td style="color:#34d399; font-size:14.5px;" data-editable="true">95 233,40 ₽ ✅</td>
-              <td style="color:#34d399; font-size:14.5px;" data-editable="true">45 293,70 ₽ ✅</td>
-              <td style="color:#60a5fa; font-size:14.5px;" data-editable="true">148 073,10 ₽</td>
+              <td style="color:#34d399; font-size:14.5px;" data-editable="true">55 940,70 ₽ ✅</td>
+              <td style="color:#60a5fa; font-size:14.5px;" data-editable="true">139 426,10 ₽</td>
             </tr>
           </tbody>
         </table>
@@ -3596,12 +3630,12 @@
       document.querySelectorAll('.sheet-item').forEach(item => {
         state[item.getAttribute('data-id')] = item.getAttribute('data-in') === 'true';
       });
-      localStorage.setItem('lav_sheet_dec16_v44', JSON.stringify(state));
+      localStorage.setItem('lav_sheet_dec10_v45', JSON.stringify(state));
     }
 
     function loadSheetState() {
       try {
-        const raw = localStorage.getItem('lav_sheet_dec16_v44');
+        const raw = localStorage.getItem('lav_sheet_dec10_v45');
         if (!raw) return;
         const state = JSON.parse(raw);
         document.querySelectorAll('.sheet-item').forEach(item => {
@@ -3618,10 +3652,10 @@
 
 
     // ==================== 7. КАЛЕНДАРЬ (ОКТЯБРЬ, НОЯБРЬ, ДЕКАБРЬ 2026) ====================
-    const CAL_STORAGE_KEY = 'lav_calendar_events_2026_v44_dec09';
+    const CAL_STORAGE_KEY = 'lav_calendar_events_2026_v45_dec10';
     const CAL_NOTES_KEY = 'lav_calendar_daynotes_2026_v2';
     let currentCalMonth = 11; // 9 = Октябрь, 10 = Ноябрь, 11 = Декабрь
-    let selectedCalDateKey = '2026-12-09';
+    let selectedCalDateKey = '2026-12-10';
 
     const DEFAULT_CAL_EVENTS = {
       '2026-10-14': [{ text: '💰 Выплата: 7 000 ₽', type: 'ev-pay' }],
@@ -3632,17 +3666,21 @@
       '2026-11-18': [{ text: '💰 ПОЛУЧЕНО: 21 198,20 ₽ ✅', type: 'ev-pay' }],
       '2026-11-25': [{ text: '💰 ПОЛУЧЕНО: 24 535,20 ₽ ✅', type: 'ev-pay' }],
       '2026-12-02': [{ text: '💰 ПОЛУЧЕНО: 24 763,70 ₽ ✅', type: 'ev-pay' }],
-      '2026-12-08': [{ text: '✅ СДАНО: 0606 (пожар снят!) • 0611 ушёл и УТВЕРЖДЁН!', type: 'ev-pay' }],
+      '2026-12-08': [{ text: '✅ СДАНО: 0606 (пожар снят!)', type: 'ev-plan' }],
       '2026-12-09': [
-        { text: '💰 ВЫПЛАТА СЕГОДНЯ: 20 530,00 ₽ ✅ (0593 🏆, 0545 🏆, 0637 +5к)', type: 'ev-pay' },
-        { text: '🏆 0611 УТВЕРДИЛИ (+8 647 ₽ на 16.12 — напомнить Елене!)', type: 'ev-pay' },
-        { text: '🔥 Сдать: 0574 (обещала в СР!), 0600 (33 м²), + лёгкие 0601 / 0640 / 0654', type: 'ev-hot' }
+        { text: '💰 ПОЛУЧЕНО: 31 177,00 ₽ ✅ (0611 10 647 + 0593 8 780 + 0545 6 750 + 0637 5 000!)', type: 'ev-pay' },
+        { text: '✅ СДАНО: 0574 и 0600 — ГОРЯЩИХ ПРОСРОЧЕК БОЛЬШЕ НЕТ!', type: 'ev-plan' }
       ],
-      '2026-12-10': [{ text: '💎 ЧИСТЫЙ ДЕНЬ: Новые дорогие проекты! • В ночь агенту: 0631', type: 'ev-pay' }],
-      '2026-12-11': [{ text: '💎 ЧИСТЫЙ ДЕНЬ: Новые дорогие проекты! • В ночь агенту: 0663 + 0589', type: 'ev-pay' }],
+      '2026-12-10': [
+        { text: '💎 ЧИСТЫЙ ДЕНЬ: Новые дорогие проекты! + В окне быстрые 0601 / 0640 / 0654', type: 'ev-pay' },
+        { text: '🌙 В ночь агенту: сборка полного 0631', type: 'ev-plan' }
+      ],
+      '2026-12-11': [
+        { text: '💎 Новые дорогие проекты! • В ночь агенту: 0663 (полный) + 0589', type: 'ev-pay' }
+      ],
       '2026-12-12': [{ text: '📐 Сдать визы 0631 и 0663 (под РД до НГ!) + 0589, 0613', type: 'ev-plan' }],
-      '2026-12-15': [{ text: '🚨 НАПОМНИТЬ ЕЛЕНЕ: 0611 (+8 647 ₽) + новые утверждённые на завтра 16.12!', type: 'ev-pay' }],
-      '2026-12-16': [{ text: '💰 СРЕДА ВЫПЛАТ: Гарант 8 647 ₽ (0611) • прогноз 20 000 – 45 000 ₽ 🚀', type: 'ev-pay' }],
+      '2026-12-15': [{ text: '📋 Сверка ведомости на 16.12 (0601, 0640, 0654, 0606, 0574, 0600, 0615)', type: 'ev-pay' }],
+      '2026-12-16': [{ text: '💰 СРЕДА ВЫПЛАТ: прогноз 15 000 – 45 000 ₽ 🚀', type: 'ev-pay' }],
       '2026-12-21': [{ text: '📐 Неделя РД до НГ: чертежи 0631 и 0663 (+ 2 плана 0654)', type: 'ev-plan' }],
       '2026-12-23': [{ text: '💰 Среда выплат', type: 'ev-pay' }],
       '2026-12-30': [{ text: '💰 Финальная выплата года 🎄', type: 'ev-pay' }]
@@ -3693,7 +3731,7 @@
         const cell = document.createElement('div');
         const dow = new Date(year, monthIndex, d).getDay(); // 3 = Среда
         let cls = 'cal-day';
-        if (dateKey === '2026-12-09') cls += ' today';
+        if (dateKey === '2026-12-10') cls += ' today';
         else if (dow === 3) cls += ' payday';
         if (dateKey === selectedCalDateKey) cls += ' selected-day';
         cell.className = cls;
@@ -3713,7 +3751,7 @@
         cell.innerHTML = `
           <div class="cal-day-num">
             <span>${d}</span>
-            <span style="font-size:10px;">${dateKey === '2026-12-09' ? '🔥 СЕГОДНЯ' : (hasNote ? '📝' : (dow === 3 ? '💵' : ''))}</span>
+            <span style="font-size:10px;">${dateKey === '2026-12-10' ? '🔥 СЕГОДНЯ' : (hasNote ? '📝' : (dow === 3 ? '💵' : ''))}</span>
           </div>
           <div class="cal-events-mini">${pillsHtml}</div>
         `;
@@ -3736,7 +3774,7 @@
       const parts = selectedCalDateKey.split('-');
       const monthsRu = ['Января','Февраля','Марта','Апреля','Мая','Июня','Июля','Августа','Сентября','Октября','Ноября','Декабря'];
       const mName = monthsRu[parseInt(parts[1], 10) - 1];
-      titleEl.textContent = `📌 ${parseInt(parts[2], 10)} ${mName} ${parts[0]}` + (selectedCalDateKey === '2026-12-09' ? ' (Сегодня — Среда 💰)' : '');
+      titleEl.textContent = `📌 ${parseInt(parts[2], 10)} ${mName} ${parts[0]}` + (selectedCalDateKey === '2026-12-10' ? ' (Сегодня — Четверг)' : '');
 
       const eventsMap = getCalEvents();
       const dayEvents = eventsMap[selectedCalDateKey] || [];
@@ -3787,8 +3825,8 @@
 
 
     // ==================== 8. ПРОЕКТЫ В РАБОТЕ И ИНТЕРАКТИВНЫЙ КОНСТРУКТОР ПРОМПТОВ АГЕНТАМ ====================
-    const WORK_PROJECTS_KEY = 'lav_work_projects_db_v44_dec09';
-    let currentWorkProjId = '0574';
+    const WORK_PROJECTS_KEY = 'lav_work_projects_db_v45_dec10';
+    let currentWorkProjId = '0601';
     let currentWorkRoomKey = 'hall';
     var currentVizRoomKey = 'hall';
     let currentAgentStage = 'modeling';
@@ -3898,12 +3936,152 @@
 
     const DEFAULT_WORK_PROJECTS = [
   {
+    "id": "0601",
+    "name": "Влад и Леда • Визы 81.8 м² (ВД Светлана • Паспорт готов!)",
+    "channel": "📱 TG",
+    "format": "🎨 Только Визы",
+    "price": "9 922,50 ₽ (✅ 04.11: 3 000 ₽ • Остаток: 6 922,50 ₽)",
+    "status": "⚡ №3 — ЛЁГКИЕ ИИ-ПРАВКИ! Им всё понравилось → скинуть и забрать +6 922,50 ₽ в среду 16.12!",
+    "closed": false,
+    "folder": "D:\\ФАНАТИКС\\0601",
+    "voiceDump": "Новый проект 0601 (в TG, ВД Светлана, площадь 81 м², только 3D-визуализация). Расчёт по тарифу Стандарт (80–150 м² = 3 500 ₽/м², со скидкой 30% = 2 450 ₽/м², визы 5% = 122,50 ₽/м²): 81 × 122,50 = 9 922,50 ₽ (если посчитали по ставке 136,50 ₽/м² — 11 056,50 ₽). В таблице выплат на 04.11 уже стоит аванс +3 000 ₽! Анкета у Светланы есть, ждём только референсы и назначаем созвон.",
+    "baseStyle": "Анкета у ВД Светланы есть — ждём референсы от заказчика",
+    "baseFloor": "",
+    "baseWalls": "",
+    "baseCeiling": "Чистый белый матовый потолок без чёрных рамок по умолчанию",
+    "baseFamily": "Площадь 81 м². ВД Светлана.",
+    "rooms": {},
+    "deadline": "⚡ №1 БЫСТРО НА 16.12 — Лёгкие ИИ-правки (+6 922,50 ₽)",
+    "deadlineColor": "red",
+    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 04.11.2026 = 3 000,00 ₽ (аванс визы) • Остаток за визы: 6 922,50 ₽"
+  },
+  {
+    "id": "0640",
+    "name": "Проект 0640 (1 комната — в паре с 0620)",
+    "channel": "💬 MAX",
+    "format": "🎨 Только Визы (1 комн.)",
+    "price": "6 742 ₽ (4 742 база + 2 000 с/у • ✅ Получено 5 000 ₽ • Остаток: 1 742 ₽)",
+    "status": "⚡ №4 — СЦЕНА УЖЕ СОБРАНА! 30 мин рендер, отправить и навсегда вычеркнуть чат (+1 742 ₽).",
+    "closed": false,
+    "folder": "D:\\ФАНАТИКС\\0640",
+    "voiceDump": "Новый проект 0640 в MAX — провести созвон до отъезда (14.11.2026).",
+    "baseStyle": "",
+    "baseFloor": "",
+    "baseWalls": "",
+    "baseCeiling": "Чистовой потолок с учётом опуска 3000 мм",
+    "baseFamily": "",
+    "rooms": {},
+    "deadline": "⚡ №2 БЫСТРО НА 16.12 — Сцена готова, 30 мин рендер (+1 742 ₽)",
+    "deadlineColor": "red",
+    "infoAudit": "📋 В ТАБЛИЦЕ: 18.11.2026 = 3 000,00 ₽ ✅ (аванс визы) • Общая за 0620+0640 = 14 242 ₽ (остаток за оба: 8 242,00 ₽)"
+  },
+  {
+    "id": "0654",
+    "name": "Евродвушка 43 м² • Полный проект (ВД Валерия Г.)",
+    "channel": "📱 TG",
+    "format": "📋 Полный проект",
+    "price": "16 000 ₽ (✅ Получено 9 000 ₽ • Остаток: 7 000 ₽ + обсуждают доп. с/у 2 эт.!)",
+    "status": "⚡ №5 — ИМ ВСЁ ПОНРАВИЛОСЬ! Мелкие правки → закрыть визы на 16.12 + всего 2 плана за 1 вечер до Нового года (+7 000 ₽)!",
+    "closed": false,
+    "folder": "D:\\ФАНАТИКС\\0654",
+    "voiceDump": "📂 ПОЛНОЕ ДОСЬЕ С ФОТО И ПРОМПТОМ ДЛЯ ANTIGRAVITY: https://lavinteriors.pro/office/0654/ • Заказчики: Сергей (рост 190 см) и Елизавета Бардуковы, 1 ребёнок, 2 маленькие собаки. 1-й этаж таунхауса в д. Кривцово (H=3000 мм). Разворот лестницы по примеру соседей Авито, сдвиг санузла влево с сохранением нормального кабинета (стол глуб. 900 мм на 2 монитора + диван 1400-1600 мм). Кухня в потолок 3000 мм, столешница 900-920 мм, газовый котёл в пенале, газ. варочная 3 конф., встроенная вытяжка, ПММ 600, тонированная витрина с подсветкой, ТВ на кронштейне БЕЗ тумбы. Гостевой СУ без душа: шкаф над инсталляцией, раковина-лапомойка.",
+    "baseStyle": "",
+    "baseFloor": "",
+    "baseWalls": "",
+    "baseCeiling": "Чистовой потолок с учётом опуска 3000 мм",
+    "baseFamily": "ЛПР Сергей (40 м², полный проект). Созвон в среду 28.10 после 16:00.",
+    "rooms": {},
+    "deadline": "⚡ №3 БЫСТРО НА 16.12 — Мелкие правки (+7 000 ₽ + 2 плана до НГ!)",
+    "deadlineColor": "red",
+    "infoAudit": "📋 В ТАБЛИЦЕ: 28.10.2026 = 4 000 ₽ (2к бриф + 2к аванс) + 11.11.2026 = 5 000 ₽ (3 000 ₽ ПР + 2 000 ₽ аванс виз) • Остаток за визы и 2 плана: 7 000,00 ₽"
+  },
+  {
+    "id": "0589",
+    "name": "Никита С. • Визы 120 м² (Ждём анкету)",
+    "channel": "💬 MAX",
+    "format": "🎨 Только Визы",
+    "price": "14 945 ₽ (✅ 11.11: 3 500 ₽ • Остаток: 11 445 ₽)",
+    "status": "🟠 №10 — ПОРА ОТПРАВЛЯТЬ (120 м², ждёт с 13.11)! Агенту в ночь → сдать ПТ–СБ 11–12.12 (+11 445 ₽).",
+    "closed": false,
+    "folder": "D:\\ФАНАТИКС\\0589",
+    "voiceDump": "Новый проект 0589 (120 м², только визуализации), взяла в работу 28.10.2026. Оплата около 15 000 ₽ (по стандартной сетке 120 м² = 16 400 ₽). Сейчас ждём от заказчика заполненную анкету по визуализации, после чего проведём созвон. Аванс (2 000 ₽) пойдёт в ведомость на следующую неделю (04.11).",
+    "baseStyle": "Ждём заполненную анкету и референсы от заказчика",
+    "baseFloor": "",
+    "baseWalls": "",
+    "baseCeiling": "Чистовой потолок с учётом опуска 3000–3050 мм",
+    "baseFamily": "Площадь 120 м². Взяла в работу 28.10.2026. Аванс на следующую неделю (04.11).",
+    "rooms": {},
+    "deadline": "🟠 ПТ–СБ 11–12.12 — Собрать ночным агентом (+11 445 ₽)",
+    "deadlineColor": "amber",
+    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 11.11.2026 = 3 500,00 ₽ (ВД Елена, аванс из 14 945,00 ₽, 5% — придёт завтра!) • Остаток: 11 445,00 ₽"
+  },
+  {
+    "id": "0613",
+    "name": "Анастасия • Визы 73 м² (ВД Алёна • С 30.10 ждут визы)",
+    "channel": "💬 MAX",
+    "format": "🎨 Только Визы",
+    "price": "12 100 ₽ (✅ 04.11: 2 500 ₽ • Остаток: 9 600 ₽)",
+    "status": "🟠 №11 — ДАЛИ ОБРАТНУЮ СВЯЗЬ! Внести правки спокойно СБ–ПН 12–14.12 (+9 600 ₽).",
+    "closed": false,
+    "folder": "D:\\ФАНАТИКС\\0613",
+    "voiceDump": "Новый проект 0613 (73 м², оплата 12 100 ₽, 3D-визуализация). Папка D:\\ФАНАТИКС\\0613 готова. Получаем от заказчика планировку, анкету и референсы, проводим первичный созвон (аванс +2 000 ₽ в ведомость на 04.11, остаток за визы 10 100 ₽).",
+    "baseStyle": "Ждём заполненную анкету и референсы от заказчика",
+    "baseFloor": "",
+    "baseWalls": "",
+    "baseCeiling": "Чистый белый матовый потолок без чёрных рамок по умолчанию",
+    "baseFamily": "Площадь 73 м². Взяла в работу 30.10.2026. Аванс +2 000 ₽ на 04.11.",
+    "rooms": {},
+    "deadline": "🟠 СБ–ПН 12–14.12 — Внести правки (+9 600 ₽)",
+    "deadlineColor": "amber",
+    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 04.11.2026 = 2 500,00 ₽ (аванс визы) • Остаток за сдачу виз: 9 600,00 ₽"
+  },
+  {
+    "id": "0631",
+    "name": "Светлана • Полный проект 53.67 / 57.8 м² (ВД Елена)",
+    "channel": "📱 TG",
+    "format": "📋 Полный проект",
+    "price": "29 304,60 ₽ (✅ Получено 10 000 ₽ • Остаток: 19 304,60 ₽)",
+    "status": "🟣 №8 — ПОЛНЫЙ (НУЖНЫ ЧЕРТЕЖИ ДО НГ)! Рефы с 24.11. Агенту в ночь ЧТ→ПТ → сдать визы 11–12.12 → спокойно РД 21–26.12 (ост. 19 304,60 ₽)!",
+    "deadline": "🟣 ПТ–СБ 11–12.12 — Визы под РД до НГ (19 304,60 ₽)",
+    "deadlineColor": "purple",
+    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 04.11.2026 = 4 000,00 ₽ (бриф+аванс) • Остаток за план/визы/РД: 25 304,60 ₽",
+    "closed": false,
+    "folder": "D:\\ФАНАТИКС\\0631",
+    "voiceDump": "Новый полный проект 0631 в Telegram (тариф Стандарт, 57.8 м²). Стоимость договора со скидкой 30%: 57.8 × 2730 = 157 794 ₽. Мои 20% (57.8 × 546 ₽/м²) = 31 558,80 ₽ (1-й платёж Бриф+Аванс = 4 000 ₽ на 04.11, остаток по этапам = 27 558,80 ₽). Сегодня написать повторно и назначить созвон.",
+    "baseStyle": "",
+    "baseFloor": "",
+    "baseWalls": "",
+    "baseCeiling": "Чистовой потолок 3000–3050 мм (с учётом опуска потолка)",
+    "baseFamily": "",
+    "rooms": {}
+  },
+  {
+    "id": "0663",
+    "name": "Полный проект 66 м² (Тариф Стандарт • Нужно провести Бриф!)",
+    "channel": "📱 TG",
+    "format": "📐 Полный проект",
+    "price": "36 200 ₽ (✅ Получено 10 000 ₽ • Остаток: 26 200 ₽)",
+    "status": "🟣 №9 — ПОЛНЫЙ (НУЖНЫ ЧЕРТЕЖИ ДО НГ)! Агенту в ночь ПТ→СБ → сдать визы 12–14.12 → спокойно РД 22–28.12 (ост. 26 200 ₽)!",
+    "closed": false,
+    "folder": "D:\\ФАНАТИКС\\0663",
+    "voiceDump": "Новый полный проект 0663 в Telegram (тариф Стандарт, площадь 66 м²). По формуле компании (3 900 ₽/м² − 30% = 2 730 ₽/м², наши 20% = 546 ₽/м²): 66 × 546 = 36 036,00 ₽ (1-й этап Бриф+Планировка 40% = 14 414,40 ₽). Нужно назначить и провести созвон по Брифу!",
+    "baseStyle": "Ждём созвона по Брифу (66 м², Стандарт)",
+    "baseFloor": "",
+    "baseWalls": "",
+    "baseCeiling": "Чистый белый матовый потолок без чёрных рамок по умолчанию",
+    "baseFamily": "Площадь 66 м², тариф Стандарт (Полный проект).",
+    "rooms": {},
+    "deadline": "🟣 СБ–ПН 12–14.12 — Визы под РД до НГ (26 200 ₽)",
+    "deadlineColor": "purple",
+    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 04.11.2026 = 4 000,00 ₽ (2 000 ₽ бриф + 2 000 ₽ аванс из 36 200 ₽, 20%) • Остаток: 32 200,00 ₽"
+  },
+  {
     "id": "0574",
     "name": "Андрей • 2-эт. дом 54.73 м² (ВД Валерия Г.)",
     "channel": "📱 TG",
     "format": "🎨 Только Визы",
     "price": "12 142 ₽ (✅ 21.10: 3 000 ₽ • Остаток: 9 142 ₽)",
-    "status": "🔥 №1 — ОБЕЩАЛА В СРЕДУ 09.12! Главный горящий проект по сроку прямо на сегодня (+9 142 ₽).",
+    "status": "✅ ОТПРАВЛЕНА ВЧЕРА 09.12 (ТОЧНО В ОБЕЩАННУЮ СРЕДУ)! Мяч на стороне Андрея — ждём ОС (+9 142 ₽)!",
     "closed": false,
     "folder": "D:\\ФАНАТИКС\\0574",
     "voiceDump": "С планировкой наконец-то разобрались (Итоговое_планировочное_решение_0574.pdf на 54.73 м², 2 этажа, 7 зон). Анкета 0574.pdf (46 стр.) полностью разобрана. Ждём передачу готовой 3D-модели (сцены) от комплектатора и сразу переходим к визуализациям!",
@@ -3956,8 +4134,8 @@
         "refs": "D:\\ФАНАТИКС\\0574\\Итоговое_планировочное_решение_0574.pdf\nD:\\ФАНАТИКС\\0574\\0574.pdf"
       }
     },
-    "deadline": "🔴 №1 СР 09.12 (СЕГОДНЯ!) — Обещала отдать в среду (+9 142 ₽)",
-    "deadlineColor": "red",
+    "deadline": "🔵 ОТПРАВЛЕНО 09.12 — Ждём ОС (+9 142 ₽)",
+    "deadlineColor": "blue",
     "infoAudit": "📋 В ТАБЛИЦЕ (ОКТЯБРЬ): 21.10.2026 = 3 000,00 ₽ (аванс визы) • Остаток за сдачу виз 2-эт. дома: 9 142,00 ₽"
   },
   {
@@ -3966,7 +4144,7 @@
     "channel": "💬 MAX",
     "format": "🎨 Только Визы",
     "price": "6 600 ₽ (✅ 11.11: 2 500 ₽ • Остаток: 4 100 ₽)",
-    "status": "🔥 №2 — ОБЕЩАЛА ПН–ВТ (33 м²)! Маленький объём — быстро скинуть сегодня/завтра (+4 100 ₽).",
+    "status": "✅ ОТПРАВЛЕНА ВЧЕРА 09.12! Мяч на стороне Оксаны — ждём ОС (+4 100 ₽)!",
     "closed": false,
     "folder": "D:\\ФАНАТИКС\\0600",
     "voiceDump": "Новый проект 0600 (33 м², оплата 6 600 ₽, только 3D-визуализация). Название/статус: «Ждём пока анкету». Папка D:\\ФАНАТИКС\\0600 создана. Как только заказчик пришлёт анкету и референсы — проведём созвон (аванс +2 000 ₽ на 04.11, остаток за визы 4 600 ₽).",
@@ -3976,149 +4154,9 @@
     "baseCeiling": "Чистый белый матовый потолок без чёрных рамок по умолчанию",
     "baseFamily": "Площадь 33 м². Взяла в работу 30.10.2026. Ждём пока анкету.",
     "rooms": {},
-    "deadline": "🔴 №2 СР 09.12 — Обещала ПН–ВТ, маленькая 33 м² (+4 100 ₽)",
-    "deadlineColor": "red",
+    "deadline": "🔵 ОТПРАВЛЕНО 09.12 — Ждём ОС (+4 100 ₽)",
+    "deadlineColor": "blue",
     "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 11.11.2026 = 2 500,00 ₽ (аванс визы — придёт завтра!) • Остаток за визы: 4 100,00 ₽"
-  },
-  {
-    "id": "0601",
-    "name": "Влад и Леда • Визы 81.8 м² (ВД Светлана • Паспорт готов!)",
-    "channel": "📱 TG",
-    "format": "🎨 Только Визы",
-    "price": "9 922,50 ₽ (✅ 04.11: 3 000 ₽ • Остаток: 6 922,50 ₽)",
-    "status": "⚡ №3 — ЛЁГКИЕ ИИ-ПРАВКИ! Им всё понравилось → скинуть и забрать +6 922,50 ₽ в среду 16.12!",
-    "closed": false,
-    "folder": "D:\\ФАНАТИКС\\0601",
-    "voiceDump": "Новый проект 0601 (в TG, ВД Светлана, площадь 81 м², только 3D-визуализация). Расчёт по тарифу Стандарт (80–150 м² = 3 500 ₽/м², со скидкой 30% = 2 450 ₽/м², визы 5% = 122,50 ₽/м²): 81 × 122,50 = 9 922,50 ₽ (если посчитали по ставке 136,50 ₽/м² — 11 056,50 ₽). В таблице выплат на 04.11 уже стоит аванс +3 000 ₽! Анкета у Светланы есть, ждём только референсы и назначаем созвон.",
-    "baseStyle": "Анкета у ВД Светланы есть — ждём референсы от заказчика",
-    "baseFloor": "",
-    "baseWalls": "",
-    "baseCeiling": "Чистый белый матовый потолок без чёрных рамок по умолчанию",
-    "baseFamily": "Площадь 81 м². ВД Светлана.",
-    "rooms": {},
-    "deadline": "🔴 №3 БЫСТРО НА 16.12 — Лёгкие ИИ-правки (+6 922,50 ₽)",
-    "deadlineColor": "red",
-    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 04.11.2026 = 3 000,00 ₽ (аванс визы) • Остаток за визы: 6 922,50 ₽"
-  },
-  {
-    "id": "0640",
-    "name": "Проект 0640 (1 комната — в паре с 0620)",
-    "channel": "💬 MAX",
-    "format": "🎨 Только Визы (1 комн.)",
-    "price": "6 742 ₽ (4 742 база + 2 000 с/у • ✅ Получено 5 000 ₽ • Остаток: 1 742 ₽)",
-    "status": "⚡ №4 — СЦЕНА УЖЕ СОБРАНА! 30 мин рендер, отправить и навсегда вычеркнуть чат (+1 742 ₽).",
-    "closed": false,
-    "folder": "D:\\ФАНАТИКС\\0640",
-    "voiceDump": "Новый проект 0640 в MAX — провести созвон до отъезда (14.11.2026).",
-    "baseStyle": "",
-    "baseFloor": "",
-    "baseWalls": "",
-    "baseCeiling": "Чистовой потолок с учётом опуска 3000 мм",
-    "baseFamily": "",
-    "rooms": {},
-    "deadline": "🔴 №4 БЫСТРО НА 16.12 — Сцена готова, 30 мин рендер (+1 742 ₽)",
-    "deadlineColor": "red",
-    "infoAudit": "📋 В ТАБЛИЦЕ: 18.11.2026 = 3 000,00 ₽ ✅ (аванс визы) • Общая за 0620+0640 = 14 242 ₽ (остаток за оба: 8 242,00 ₽)"
-  },
-  {
-    "id": "0654",
-    "name": "Евродвушка 43 м² • Полный проект (ВД Валерия Г.)",
-    "channel": "📱 TG",
-    "format": "📋 Полный проект",
-    "price": "16 000 ₽ (✅ Получено 9 000 ₽ • Остаток: 7 000 ₽ + обсуждают доп. с/у 2 эт.!)",
-    "status": "⚡ №5 — ИМ ВСЁ ПОНРАВИЛОСЬ! Мелкие правки → закрыть визы на 16.12 + всего 2 плана за 1 вечер до Нового года (+7 000 ₽)!",
-    "closed": false,
-    "folder": "D:\\ФАНАТИКС\\0654",
-    "voiceDump": "📂 ПОЛНОЕ ДОСЬЕ С ФОТО И ПРОМПТОМ ДЛЯ ANTIGRAVITY: https://lavinteriors.pro/office/0654/ • Заказчики: Сергей (рост 190 см) и Елизавета Бардуковы, 1 ребёнок, 2 маленькие собаки. 1-й этаж таунхауса в д. Кривцово (H=3000 мм). Разворот лестницы по примеру соседей Авито, сдвиг санузла влево с сохранением нормального кабинета (стол глуб. 900 мм на 2 монитора + диван 1400-1600 мм). Кухня в потолок 3000 мм, столешница 900-920 мм, газовый котёл в пенале, газ. варочная 3 конф., встроенная вытяжка, ПММ 600, тонированная витрина с подсветкой, ТВ на кронштейне БЕЗ тумбы. Гостевой СУ без душа: шкаф над инсталляцией, раковина-лапомойка.",
-    "baseStyle": "",
-    "baseFloor": "",
-    "baseWalls": "",
-    "baseCeiling": "Чистовой потолок с учётом опуска 3000 мм",
-    "baseFamily": "ЛПР Сергей (40 м², полный проект). Созвон в среду 28.10 после 16:00.",
-    "rooms": {},
-    "deadline": "🔴 №5 БЫСТРО НА 16.12 — Мелкие правки (+7 000 ₽ + 2 плана до НГ!)",
-    "deadlineColor": "red",
-    "infoAudit": "📋 В ТАБЛИЦЕ: 28.10.2026 = 4 000 ₽ (2к бриф + 2к аванс) + 11.11.2026 = 5 000 ₽ (3 000 ₽ ПР + 2 000 ₽ аванс виз) • Остаток за визы и 2 плана: 7 000,00 ₽"
-  },
-  {
-    "id": "0589",
-    "name": "Никита С. • Визы 120 м² (Ждём анкету)",
-    "channel": "💬 MAX",
-    "format": "🎨 Только Визы",
-    "price": "14 945 ₽ (✅ 11.11: 3 500 ₽ • Остаток: 11 445 ₽)",
-    "status": "🟠 №10 — ПОРА ОТПРАВЛЯТЬ (120 м², ждёт с 13.11)! Агенту в ночь → сдать ПТ–СБ 11–12.12 (+11 445 ₽).",
-    "closed": false,
-    "folder": "D:\\ФАНАТИКС\\0589",
-    "voiceDump": "Новый проект 0589 (120 м², только визуализации), взяла в работу 28.10.2026. Оплата около 15 000 ₽ (по стандартной сетке 120 м² = 16 400 ₽). Сейчас ждём от заказчика заполненную анкету по визуализации, после чего проведём созвон. Аванс (2 000 ₽) пойдёт в ведомость на следующую неделю (04.11).",
-    "baseStyle": "Ждём заполненную анкету и референсы от заказчика",
-    "baseFloor": "",
-    "baseWalls": "",
-    "baseCeiling": "Чистовой потолок с учётом опуска 3000–3050 мм",
-    "baseFamily": "Площадь 120 м². Взяла в работу 28.10.2026. Аванс на следующую неделю (04.11).",
-    "rooms": {},
-    "deadline": "🟠 №8 ПТ–СБ 11–12.12 — Собрать ночным агентом (+11 445 ₽)",
-    "deadlineColor": "amber",
-    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 11.11.2026 = 3 500,00 ₽ (ВД Елена, аванс из 14 945,00 ₽, 5% — придёт завтра!) • Остаток: 11 445,00 ₽"
-  },
-  {
-    "id": "0613",
-    "name": "Анастасия • Визы 73 м² (ВД Алёна • С 30.10 ждут визы)",
-    "channel": "💬 MAX",
-    "format": "🎨 Только Визы",
-    "price": "12 100 ₽ (✅ 04.11: 2 500 ₽ • Остаток: 9 600 ₽)",
-    "status": "🟠 №11 — ДАЛИ ОБРАТНУЮ СВЯЗЬ! Внести правки спокойно СБ–ПН 12–14.12 (+9 600 ₽).",
-    "closed": false,
-    "folder": "D:\\ФАНАТИКС\\0613",
-    "voiceDump": "Новый проект 0613 (73 м², оплата 12 100 ₽, 3D-визуализация). Папка D:\\ФАНАТИКС\\0613 готова. Получаем от заказчика планировку, анкету и референсы, проводим первичный созвон (аванс +2 000 ₽ в ведомость на 04.11, остаток за визы 10 100 ₽).",
-    "baseStyle": "Ждём заполненную анкету и референсы от заказчика",
-    "baseFloor": "",
-    "baseWalls": "",
-    "baseCeiling": "Чистый белый матовый потолок без чёрных рамок по умолчанию",
-    "baseFamily": "Площадь 73 м². Взяла в работу 30.10.2026. Аванс +2 000 ₽ на 04.11.",
-    "rooms": {},
-    "deadline": "🟠 №9 СБ–ПН 12–14.12 — Внести правки (+9 600 ₽)",
-    "deadlineColor": "amber",
-    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 04.11.2026 = 2 500,00 ₽ (аванс визы) • Остаток за сдачу виз: 9 600,00 ₽"
-  },
-  {
-    "id": "0631",
-    "name": "Светлана • Полный проект 53.67 / 57.8 м² (ВД Елена)",
-    "channel": "📱 TG",
-    "format": "📋 Полный проект",
-    "price": "29 304,60 ₽ (✅ Получено 10 000 ₽ • Остаток: 19 304,60 ₽)",
-    "status": "🟣 №8 — ПОЛНЫЙ (НУЖНЫ ЧЕРТЕЖИ ДО НГ)! Рефы с 24.11. Агенту в ночь ЧТ→ПТ → сдать визы 11–12.12 → спокойно РД 21–26.12 (ост. 19 304,60 ₽)!",
-    "deadline": "🟣 №6 ПТ–СБ 11–12.12 — Визы под РД до НГ (19 304,60 ₽)",
-    "deadlineColor": "purple",
-    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 04.11.2026 = 4 000,00 ₽ (бриф+аванс) • Остаток за план/визы/РД: 25 304,60 ₽",
-    "closed": false,
-    "folder": "D:\\ФАНАТИКС\\0631",
-    "voiceDump": "Новый полный проект 0631 в Telegram (тариф Стандарт, 57.8 м²). Стоимость договора со скидкой 30%: 57.8 × 2730 = 157 794 ₽. Мои 20% (57.8 × 546 ₽/м²) = 31 558,80 ₽ (1-й платёж Бриф+Аванс = 4 000 ₽ на 04.11, остаток по этапам = 27 558,80 ₽). Сегодня написать повторно и назначить созвон.",
-    "baseStyle": "",
-    "baseFloor": "",
-    "baseWalls": "",
-    "baseCeiling": "Чистовой потолок 3000–3050 мм (с учётом опуска потолка)",
-    "baseFamily": "",
-    "rooms": {}
-  },
-  {
-    "id": "0663",
-    "name": "Полный проект 66 м² (Тариф Стандарт • Нужно провести Бриф!)",
-    "channel": "📱 TG",
-    "format": "📐 Полный проект",
-    "price": "36 200 ₽ (✅ Получено 10 000 ₽ • Остаток: 26 200 ₽)",
-    "status": "🟣 №9 — ПОЛНЫЙ (НУЖНЫ ЧЕРТЕЖИ ДО НГ)! Агенту в ночь ПТ→СБ → сдать визы 12–14.12 → спокойно РД 22–28.12 (ост. 26 200 ₽)!",
-    "closed": false,
-    "folder": "D:\\ФАНАТИКС\\0663",
-    "voiceDump": "Новый полный проект 0663 в Telegram (тариф Стандарт, площадь 66 м²). По формуле компании (3 900 ₽/м² − 30% = 2 730 ₽/м², наши 20% = 546 ₽/м²): 66 × 546 = 36 036,00 ₽ (1-й этап Бриф+Планировка 40% = 14 414,40 ₽). Нужно назначить и провести созвон по Брифу!",
-    "baseStyle": "Ждём созвона по Брифу (66 м², Стандарт)",
-    "baseFloor": "",
-    "baseWalls": "",
-    "baseCeiling": "Чистый белый матовый потолок без чёрных рамок по умолчанию",
-    "baseFamily": "Площадь 66 м², тариф Стандарт (Полный проект).",
-    "rooms": {},
-    "deadline": "🟣 №7 СБ–ПН 12–14.12 — Визы под РД до НГ (26 200 ₽)",
-    "deadlineColor": "purple",
-    "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 04.11.2026 = 4 000,00 ₽ (2 000 ₽ бриф + 2 000 ₽ аванс из 36 200 ₽, 20%) • Остаток: 32 200,00 ₽"
   },
   {
     "id": "0606",
@@ -4278,8 +4316,8 @@
     "name": "Mid-century • Визы 78 м² (ВД Елена • Созвон проведён 06.11!)",
     "channel": "📱 TG",
     "format": "🎨 Только Визы",
-    "price": "11 147,00 ₽ (✅ Получено 2 500 ₽ • 🚨 УТВЕРЖДЁН 09.12! ПРОСИТЬ +8 647 ₽ У ВД ЕЛЕНЫ НА 16.12!)",
-    "status": "🏆 УТВЕРДИЛИ 09.12.2026! 🚨 ОБЯЗАТЕЛЬНО НАПОМНИТЬ ВД ЕЛЕНЕ поставить финальный остаток +8 647,00 ₽ в выплату на среду 16.12.2026!",
+    "price": "13 147,00 ₽ (✅ ОПЛАЧЕН 09.12: +10 647 ₽ • ⚠️ проверить возможную переплату +2к за аванс 04.11!)",
+    "status": "🏆 УТВЕРЖДЁН И ПОЛНОСТЬЮ ОПЛАЧЕН 09.12.2026 (+10 647 ₽ в переводе 31 177 ₽)! ⚠️ Похоже, забыли вычесть аванс 2 000 ₽ от 04.11 (проверить табличку).",
     "closed": true,
     "folder": "D:\\ФАНАТИКС\\0611",
     "voiceDump": "Новый проект 0611 в Telegram (ВД Елена, только 3D-визуализация). В официальной таблице уже стоит сумма 10 647,00 ₽ (это 78 м² × 136,50 ₽/м²) и на 04.11 стоит аванс +2 000,00 ₽ (остаток 8 647,00 ₽). Заказчики сейчас заполняют анкету — ждём анкету и референсы.",
@@ -4289,7 +4327,7 @@
     "baseCeiling": "Чистый белый матовый потолок без чёрных рамок по умолчанию",
     "baseFamily": "Площадь 78 м² (10 647 ₽ в таблице). ВД Елена.",
     "rooms": {},
-    "deadline": "🟢 🚨 УТВЕРЖДЁН! НАПОМНИТЬ ЕЛЕНЕ: +8 647 ₽ НА 16.12 🏆",
+    "deadline": "🟢 ЗАКРЫТ И ОПЛАЧЕН 09.12 (+10 647 ₽ 🏆)",
     "deadlineColor": "green",
     "infoAudit": "📋 В ТАБЛИЦЕ (НОЯБРЬ): 04.11.2026 = 2 000,00 ₽ (аванс визы) • Остаток за сдачу виз: 8 647,00 ₽"
   },
@@ -5369,7 +5407,7 @@
           });
           return merged;
         }
-        const oldRaw = localStorage.getItem('lav_work_projects_db_v43_dec09') || localStorage.getItem('lav_work_projects_db_v42_dec07') || localStorage.getItem('lav_work_projects_db_v41_dec02') || localStorage.getItem('lav_work_projects_db_v40_nov29') || localStorage.getItem('lav_work_projects_db_v39_nov25') || localStorage.getItem('lav_work_projects_db_v38_nov22') || localStorage.getItem('lav_work_projects_db_v37_nov22') || localStorage.getItem('lav_work_projects_db_v10') || localStorage.getItem('lav_work_projects_db_v8') || localStorage.getItem('lav_work_projects_db_v7');
+        const oldRaw = localStorage.getItem('lav_work_projects_db_v44_dec09') || localStorage.getItem('lav_work_projects_db_v43_dec09') || localStorage.getItem('lav_work_projects_db_v42_dec07') || localStorage.getItem('lav_work_projects_db_v41_dec02') || localStorage.getItem('lav_work_projects_db_v40_nov29') || localStorage.getItem('lav_work_projects_db_v39_nov25') || localStorage.getItem('lav_work_projects_db_v38_nov22') || localStorage.getItem('lav_work_projects_db_v37_nov22') || localStorage.getItem('lav_work_projects_db_v10') || localStorage.getItem('lav_work_projects_db_v8') || localStorage.getItem('lav_work_projects_db_v7');
         const fresh = JSON.parse(JSON.stringify(DEFAULT_WORK_PROJECTS));
         if (oldRaw) {
           const oldList = JSON.parse(oldRaw);
